@@ -16,6 +16,9 @@
 		<PackageLicenseExpression>MPL-2.0</PackageLicenseExpression>
 		<RepositoryUrl>https://github.com/SharpIceX/RimWorld_ImprovedWindowQuit</RepositoryUrl>
 		<Description>Window close button improvements for the RimWorld 1.7 Waylith engine.</Description>
+
+		<!-- 没想到 ditnet 居然对 SHA-256 Objects 的 Git 仓库不兼容-->
+		<EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
 	</PropertyGroup>
 
 	<ItemGroup>

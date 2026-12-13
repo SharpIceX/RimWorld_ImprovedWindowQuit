@@ -32,3 +32,6 @@ $RECYCLE.BIN/
 # Build & Cache & Temp
 .temp/
 .bin/
+
+# SteamCmd
+publish.vdf
