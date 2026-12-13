@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<Nullable>enable</Nullable>
+		<DebugType>embedded</DebugType>
+		<TargetFramework>net10.0</TargetFramework>
+		<OutputPath>$(OutputPath)Assemblies/</OutputPath>
+		<GenerateDependencyFile>false</GenerateDependencyFile>
+	</PropertyGroup>
+
+	<PropertyGroup>
+		<Version>1.0.0</Version>
+		<Company>SharpIce</Company>
+		<Authors>SharpIce</Authors>
+		<RepositoryType>git</RepositoryType>
+		<Product>Improved Window Quit</Product>
+		<PackageLicenseExpression>MPL-2.0</PackageLicenseExpression>
+		<RepositoryUrl>https://github.com/SharpIceX/RimWorld_ImprovedWindowQuit</RepositoryUrl>
+		<Description>Window close button improvements for the RimWorld 1.7 Waylith engine.</Description>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="../public/**/*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<Link>../$([MSBuild]::MakeRelative('$(MSBuildProjectDirectory)/../public', '%(FullPath)'))</Link>
+		</Content>
+
+		<Content Include="../COPYING">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<Link>../COPYING</Link>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Lib.Harmony" PrivateAssets="all" />
+		<PackageReference Include="Krafs.Rimworld.Ref" PrivateAssets="all" />
+	</ItemGroup>
+</Project>

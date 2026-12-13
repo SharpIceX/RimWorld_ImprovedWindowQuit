@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SharpIce.ImprovedWindowQuit.ConfirmQuitGeneral>確定要離開遊戲嗎？</SharpIce.ImprovedWindowQuit.ConfirmQuitGeneral>
+	<SharpIce.ImprovedWindowQuit.PermadeathSaveFailed>無悔模式離開前存檔失敗，已取消離開。</SharpIce.ImprovedWindowQuit.PermadeathSaveFailed>
+	<SharpIce.ImprovedWindowQuit.PermadeathSaveInvalidName>無悔模式存檔失敗：無法取得有效的存檔名稱，已取消離開。</SharpIce.ImprovedWindowQuit.PermadeathSaveInvalidName>
+
+	<SharpIce.ImprovedWindowQuit.ConfirmQuitSavingDisabled>
+目前遊戲正在進行特殊事件（例如重力船起飛／降落動畫等），無法存檔，是否不存檔直接離開？
+
+！！！這將會遺失您未儲存的進度！！！
+！！！這將會遺失您未儲存的進度！！！
+！！！這將會遺失您未儲存的進度！！！
+	</SharpIce.ImprovedWindowQuit.ConfirmQuitSavingDisabled>
+</LanguageData>

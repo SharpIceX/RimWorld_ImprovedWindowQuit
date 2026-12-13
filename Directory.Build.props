@@ -1,0 +1,18 @@
+<Project>
+	<PropertyGroup>
+		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+		<OutputPath>$(MSBuildThisFileDirectory).bin/$(MSBuildProjectName)/</OutputPath>
+		<AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+		<BaseIntermediateOutputPath>$(MSBuildThisFileDirectory).temp/obj/$(MSBuildProjectName)/</BaseIntermediateOutputPath>
+
+		<ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+		<PathMap>$([MSBuild]::EnsureTrailingSlash('$(MSBuildProjectDirectory)'))=/workspace/build/</PathMap>
+	</PropertyGroup>
+
+	<Target Name="CleanCurrentProjectArtifacts" AfterTargets="Clean">
+		<ItemGroup>
+			<_ProjectArtifactDirs Include="$(MSBuildThisFileDirectory).bin/$(MSBuildProjectName)" />
+		</ItemGroup>
+		<RemoveDir Directories="@(_ProjectArtifactDirs)" />
+	</Target>
+</Project>

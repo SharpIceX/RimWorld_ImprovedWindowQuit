@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SharpIce.ImprovedWindowQuit.ConfirmQuitGeneral>Are you sure you want to quit?</SharpIce.ImprovedWindowQuit.ConfirmQuitGeneral>
+	<SharpIce.ImprovedWindowQuit.PermadeathSaveFailed>Failed to save in Commitment mode before quitting. Quit canceled.</SharpIce.ImprovedWindowQuit.PermadeathSaveFailed>
+	<SharpIce.ImprovedWindowQuit.PermadeathSaveInvalidName>Commitment mode save failed: Could not determine a valid save name. Quit canceled.</SharpIce.ImprovedWindowQuit.PermadeathSaveInvalidName>
+
+	<SharpIce.ImprovedWindowQuit.ConfirmQuitSavingDisabled>
+Saving is currently disabled due to an ongoing special event (such as a gravship launching or landing). Quit without saving?
+
+!!! ALL UNSAVED PROGRESS WILL BE LOST !!!
+!!! ALL UNSAVED PROGRESS WILL BE LOST !!!
+!!! ALL UNSAVED PROGRESS WILL BE LOST !!!
+	</SharpIce.ImprovedWindowQuit.ConfirmQuitSavingDisabled>
+</LanguageData>

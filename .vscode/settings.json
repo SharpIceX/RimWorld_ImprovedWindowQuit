@@ -1,0 +1,11 @@
+{
+	"xml.validation.noGrammar": "ignore",
+
+	"[xml]": {
+		"editor.defaultFormatter": "csharpier.csharpier-vscode"
+	},
+	"[csharp]": {
+		"editor.defaultFormatter": "csharpier.csharpier-vscode"
+	},
+	"dotnet.defaultSolution": "RimWorld_ImprovedWindowQuit.slnx"
+}

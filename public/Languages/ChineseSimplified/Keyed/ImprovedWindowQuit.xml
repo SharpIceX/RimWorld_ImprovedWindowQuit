@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SharpIce.ImprovedWindowQuit.ConfirmQuitGeneral>是否退出游戏？</SharpIce.ImprovedWindowQuit.ConfirmQuitGeneral>
+	<SharpIce.ImprovedWindowQuit.PermadeathSaveFailed>硬核模式退出前存档失败，已取消退出。</SharpIce.ImprovedWindowQuit.PermadeathSaveFailed>
+	<SharpIce.ImprovedWindowQuit.PermadeathSaveInvalidName>硬核模式存档失败：无法获取有效的存档名称，已取消退出。</SharpIce.ImprovedWindowQuit.PermadeathSaveInvalidName>
+
+	<SharpIce.ImprovedWindowQuit.ConfirmQuitSavingDisabled>
+当前游戏正在执行特殊操作（例如逆重飞船起飞/降落动画等），无法保存游戏，是否不保存退出？
+
+！！！这会丢失您未保存的进度！！！
+！！！这会丢失您未保存的进度！！！
+！！！这会丢失您未保存的进度！！！
+	</SharpIce.ImprovedWindowQuit.ConfirmQuitSavingDisabled>
+</LanguageData>
