@@ -6,7 +6,7 @@
 		<BaseIntermediateOutputPath>$(MSBuildThisFileDirectory).temp/obj/$(MSBuildProjectName)/</BaseIntermediateOutputPath>
 
 		<ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
-		<PathMap>$([MSBuild]::EnsureTrailingSlash('$(MSBuildProjectDirectory)'))=/workspace/build/</PathMap>
+		<PathMap>$([MSBuild]::EnsureTrailingSlash('$(MSBuildThisFileDirectory)'))=/workspace/build/</PathMap>
 	</PropertyGroup>
 
 	<Target Name="CleanCurrentProjectArtifacts" AfterTargets="Clean">
